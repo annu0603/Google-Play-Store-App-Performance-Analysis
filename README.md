@@ -51,10 +51,11 @@ This Power BI project visualizes these aspects to support **data-driven decision
 
 ---
 
-📷 Dashboard Preview
+## 📷 Dashboard Preview
 
 <img width="956" height="550" alt="image" src="https://github.com/user-attachments/assets/fb519e2c-2342-4e4b-b118-5cef2dda2e41" />
 
+---
 
 ## 📌 How to Use
 1. Clone or download this repository.  
